@@ -147,3 +147,4 @@ The project uses ts-node to run TypeScript directly in development and can be co
 ## License
 
 ISC
+# node-mysql
